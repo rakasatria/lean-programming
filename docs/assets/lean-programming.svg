@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="title description">
+  <title id="title">Lean Programming</title>
+  <desc id="description">Release workflow for Claude Code, Antigravity and Codex. Three stacked layers of work lead to a check mark.</desc>
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#091322"/>
+      <stop offset="1" stop-color="#10243b"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#22debe" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#22debe" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#a3bde3" opacity=".26"/>
+    </pattern>
+    <linearGradient id="mint" x2="1" y2="1">
+      <stop stop-color="#c2ffe7"/>
+      <stop offset=".55" stop-color="#54f3c2"/>
+      <stop offset="1" stop-color="#19c6bf"/>
+    </linearGradient>
+    <linearGradient id="slate" x2=".4" y2="1">
+      <stop stop-color="#0f203b"/>
+      <stop offset="1" stop-color="#25477c"/>
+    </linearGradient>
+    <path id="tile" d="M-123-7 -14-62 Q0-69 14-62 L123-7 Q137 0 123 7 L14 62 Q0 69-14 62 L-123 7 Q-137 0-123-7Z"/>
+    <path id="edge" d="M-130 0 V13 Q-130 17-123 20 L-14 75 Q0 82 14 75 L123 20 Q130 17 130 13 V0"/>
+    <g id="tray" stroke="#769be7" stroke-width="1.6">
+      <use xlink:href="#edge" fill="#0c1932"/>
+      <use xlink:href="#tile" fill="url(#slate)"/>
+      <use xlink:href="#tile" transform="scale(.83)" fill="none" opacity=".6" stroke-dasharray="5 5"/>
+      <path d="m-108 20 15 7.5 m6 3 6 3" stroke="#6fffd5" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <path id="spark" d="M0-10 Q1-1 10 0 Q1 1 0 10 Q-1 1-10 0 Q-1-1 0-10" fill="#bbfff1"/>
+  </defs>
+
+  <rect width="1200" height="312" rx="20" fill="url(#sky)"/>
+  <rect width="1200" height="312" rx="20" fill="url(#dots)"/>
+  <ellipse cx="955" cy="120" rx="260" ry="225" fill="url(#halo)"/>
+
+  <g font-family="Menlo, Consolas, monospace">
+    <path d="M65 64 76 75 65 86 M81 64 92 75 81 86" fill="none" stroke="#55f5c8" stroke-width="5"/>
+    <text x="113" y="82" fill="#77fbd8" font-weight="bold" font-size="20" letter-spacing="3">RELEASE WORKFLOW</text>
+    <text x="59" y="177" font-family="Arial, Helvetica, sans-serif" font-size="76" textLength="645" lengthAdjust="spacingAndGlyphs" letter-spacing="-3" font-weight="bold" fill="#f5faff">Lean Programming</text>
+    <text x="64" y="238" fill="#c4d5ed" font-size="24">Claude Code<tspan dx="15" fill="#54edc9">/</tspan><tspan dx="15">Antigravity</tspan><tspan dx="15" fill="#54edc9">/</tspan><tspan dx="15">Codex</tspan></text>
+  </g>
+
+  <!-- The three trays share one isometric outline. -->
+  <g transform="translate(955 95)">
+    <g stroke="#6d9fe9" fill="none" stroke-width="1.5" opacity=".6">
+      <path d="M-244-95 -244-34 -94 41 M-166-95 -166-50 -100-17 M72-36 190-95 M102-13 245-78"/>
+      <path d="M-110 78 -206 126 V217 M-86 121 -149 153 V217 M75 144 221 217 M100 99 245 172 M109 56 245 124"/>
+      <path d="M-183 68 -100 110 M90 37 190-13 H245 M160 178 V119 L94 86" stroke="#65f9d7"/>
+    </g>
+    <g fill="#101d33" stroke-width="2.5">
+      <circle cx="-244" cy="-34" r="5" stroke="#82aeff"/>
+      <circle cx="-149" cy="153" r="5" stroke="#82aeff"/>
+      <circle cx="-183" cy="68" r="5" stroke="#65f9d7"/>
+      <circle cx="190" cy="-13" r="5" stroke="#65f9d7"/>
+      <circle cx="160" cy="178" r="5" stroke="#65f9d7"/>
+    </g>
+    <use xlink:href="#tray" y="114"/>
+    <use xlink:href="#tray" y="57"/>
+    <use xlink:href="#edge" fill="#098e8b" stroke="#50efc6" stroke-width="2"/>
+    <use xlink:href="#tile" fill="url(#mint)" stroke="#c5ffef" stroke-width="2"/>
+    <path d="M-44 0 -12 17 47-14" fill="none" stroke="#083437" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"/>
+    <use xlink:href="#spark" x="-148" y="-9"/>
+    <use xlink:href="#spark" x="122" y="-55"/>
+    <use xlink:href="#spark" x="181" y="50"/>
+    <use xlink:href="#spark" x="-176" y="183"/>
+  </g>
+</svg>

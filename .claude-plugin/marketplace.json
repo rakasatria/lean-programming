@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "lean-programming",
-  "description": "Lean release workflow for Claude Code, Antigravity and Codex, plus the three plugins it needs, pinned to tested versions.",
+  "description": "A release workflow for Claude Code, Antigravity and Codex with all three prerequisite plugins pinned to tested versions.",
   "owner": {
     "name": "rakasatria",
     "url": "https://github.com/rakasatria"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "lean-programming",
-      "description": "Queue-driven releases: model-tiered subagents, 1st review, independent 2nd gate from another vendor, screenshots, merge, tag, push.",
+      "description": "Turn queued plans into tagged releases with automated tests, a second review from another vendor and optional pushes.",
       "source": "./plugins/lean-programming",
       "category": "development"
     },

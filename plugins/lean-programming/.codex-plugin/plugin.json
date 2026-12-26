@@ -1,6 +1,6 @@
 {
   "name": "lean-programming",
-  "description": "Queue-driven releases: model-tiered subagents, 1st review, independent 2nd gate from another vendor, screenshots, merge, tag, push.",
+  "description": "Turn queued plans into tagged releases with automated tests, a second review from another vendor and optional pushes.",
   "author": {
     "name": "rakasatria",
     "url": "https://github.com/rakasatria"
